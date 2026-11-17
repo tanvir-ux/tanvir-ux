@@ -1,13 +1,26 @@
 ### Md Tanvir Alam
 
-CTO at **Alawaf Technologies Limited** · Dhaka, Bangladesh
+CTO / Senior Software Engineer at **Alawaf Technologies Limited** · Dhaka, Bangladesh · Open to Malaysia, Singapore, remote
 
-I am a hands-on software engineer. On GitHub since December 2014. [Website](https://tanvir-ux.github.io)
+Hands-on software engineer with 5+ years of Java/J2EE and full-stack development. I build Spring Boot microservices, REST/SOAP and Kafka event-driven integrations, IAM and Single Sign-On (OIDC, OAuth2, SAML2, JWT), and Angular, Vue.js and TypeScript front ends with Node.js services. I also build generative AI applications: agents, RAG pipelines and MCP tooling. [Website](https://tanvir-ux.github.io) · [AI resume](https://tanvir-ux.github.io/download/Md_Tanvir_Alam_Resume.pdf) · [Java / Full-Stack resume](https://tanvir-ux.github.io/download/Md_Tanvir_Alam_Resume_Java.pdf) · tanviralamshuvo@gmail.com · cto@alawaf.com.bd
 
 Previously worked as a contractor customizing Oracle FLEXCUBE for Bank Danamon Indonesia and SMBC Singapore.
 
+### Experience
+
+| Role | Company | Dates |
+| --- | --- | --- |
+| CTO / Senior Software Engineer | Alawaf Technologies Limited | November 2026 – Present |
+| Freelance Senior Software Engineer | Various US Clients (Remote) | Nov 2025 – Oct 2026 |
+| Lead Software Engineer / AI Consultant | MehvozSoft | Aug 2025 – Oct 2025 |
+| Senior Software Engineer (Java) | Midas Software Solutions Ltd. | Mar 2023 – Aug 2025 |
+| Application Developer | MehvozSoft | Sep 2021 – Feb 2023 |
+
 ### Current focus
 
+- Java/J2EE full stack: Spring Boot, JSP/Struts, REST/SOAP, Kafka microservices on Kubernetes
+- Identity and access management: SSO with OIDC, OAuth2, SAML2 and JWT
+- Front end: Angular, Vue.js, TypeScript, Node.js
 - AI tooling, including agents, retrieval, and MCP
 - Banking and distributed systems
 - Cybersecurity and digital forensics
